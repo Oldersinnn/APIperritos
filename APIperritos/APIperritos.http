@@ -1,0 +1,6 @@
+@APIperritos_HostAddress = http://localhost:5049
+
+GET {{APIperritos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
